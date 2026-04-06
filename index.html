@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anti-Procrastination Timer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="timer-card">
+      <p class="eyebrow">Focus better, finish faster</p>
+      <div class="title-row">
+        <span class="timer-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="img" focusable="false">
+            <rect x="22" y="4" width="20" height="8"></rect>
+            <rect x="28" y="11" width="8" height="8"></rect>
+            <circle cx="32" cy="36" r="22"></circle>
+            <path d="M32 24v13l9 6"></path>
+          </svg>
+        </span>
+        <h1>Anti-Procrastination Timer</h1>
+      </div>
+      <p class="subtitle">Set your task, stay in the zone, and let the timer keep you honest.</p>
+
+      <div class="task-section">
+        <label for="task-input">Current task</label>
+        <input id="task-input" type="text" placeholder="What are you focusing on right now?">
+      </div>
+
+      <div class="task-section">
+        <label for="duration-input">Session length (minutes)</label>
+        <input id="duration-input" type="number" min="1" value="25" placeholder="Enter custom minutes">
+      </div>
+
+      <div class="timer-display" id="timer-display" aria-live="polite">25:00</div>
+
+      <div class="controls">
+        <button id="start-btn" class="btn btn-primary" type="button">Start</button>
+        <button id="pause-btn" class="btn btn-secondary" type="button">Pause</button>
+        <button id="reset-btn" class="btn btn-ghost" type="button">Reset</button>
+      </div>
+
+      <div class="status-panel">
+        <p id="focus-message" class="focus-message" aria-live="polite">Ready to begin your next focus session.</p>
+        <p id="sessions-count" class="sessions-count">Sessions Completed: 0</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
